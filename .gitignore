@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+~$*
+/Pain-axis/
+/broad_pain_harvest.json
+/gemma-mlx/
