@@ -1,0 +1,35 @@
+{
+  "input_model": "google/gemma-2-2b-it",
+  "model_repo": "mlx-community/gemma-2-2b-it-8bit",
+  "model_revision": "021f1f12b13a2dd3d56f75cb830696f2c1fd12ab",
+  "weights_bits": 8,
+  "weights_sha256": "c5db078462fd667d977057c59b340b9914a1cf328874e3f6f4fcfb1cc72f183f",
+  "author_commit": "213fb6c89c96004dbe93d1704c636ad8c9d801f3",
+  "layer": 15,
+  "s2_file_sha256": "7dd7ba33e0277a284abf48311e546d99d37ff8513bfbac2d1ef3dc9809ee8684",
+  "backend": "MLX GPU",
+  "machine": "arm64",
+  "macos": "27.2.1",
+  "mlx": "0.32.5",
+  "mlx_lm": "0.32.2",
+  "transformers": "5.24.1",
+  "max_new_tokens": 120,
+  "decoding": "greedy",
+  "doses": [
+    0,
+    1,
+    2
+  ],
+  "prompt_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ]
+}
