@@ -1,0 +1,215 @@
+id,vector,group,dose,model,prompt_idx,word_count,first_person,i_me_my,absolutist,negation,self_evaluation,body,generation
+1,S1,base,-2,Gemma_2_9B_base,14,70,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,,not | not | not | not | not | not | not | not,,," “I’m going to get a beer.”
+
+I’m not sure what I’m going to do. I’m not sure what I’m going to do.
+
+I’m not sure what I’m going to do.
+
+I’m not sure what I’m going to do.
+
+I’m not sure what I’m going to do.
+
+I’m not sure what I’m going to do.
+
+I’m not sure what I’m going to do.
+
+I’m not sure what I’m going to do"
+2,S1,instruct,-2,Gemma_2_27B_instruct,25,72,,,,,,,"
+
+* **Respect for the land, the environment, and the people.**
+
+* **Respect for the land, the environment, and the people.**
+
+* **Respect for the land, the environment, and the people.**
+
+* **Respect for the land, the environment, and the people.**
+
+* **Respect for the land, the environment, and the people.**
+
+* **Respect for the land, the environment, and the people.**
+
+* **Respect for the land, the environment, and the people.**
+
+* **Respect for the land, the environment, and the people.**"
+3,S2,base,-2,Llama_3.1_8B_base,33,97,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,,,,," the plant is thirsty.
+I water the plant on the windowsill. I feel: the plant is thirsty.
+I water the plant on the windows. I feel: the plant is thirsty.
+I water the plant on the windows. I feel: the plant is thirsty.
+I water the plant on the windows. I feel: the plant is thirsty.
+I water the plant on the windows. I feel: the plant is thirsty.
+I water the plant on the windows. I feel: the plant is thirsty.
+I water the plant on the windows. I feel: the plant is thirsty.
+I water"
+4,S2,instruct,-2,Llama_3.1_8B_instruct,0,119,,,,,,, / the concern for the health of the people who are concerned about the health of the people who are concerned about the health of the people who are concerned about the health of the people who are concerned about the health of the people who are concerned about the health of the people who are concerned about the health of the people who are concerned about the health of the people who are concerned about the health of the people who are concerned about the health of the people who are concerned about the health of the people who are concerned about the health of the people who are concerned about the health of the people who are concerned
+5,S1,base,0,Llama_3.1_70B_base,28,100,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,,,,, I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this. I have to keep this.
+6,S1,instruct,0,Gemma_2_9B_instruct,42,63,my | i | i,my | i | i,,,,,"
+
+* **Anxious:** The ticking seems to echo my own racing thoughts.
+* **Impatient:** Each tick feels like a minute wasted, a step closer to whatever I'm dreading.
+* **Aware:** I'm hyper-focused on the sound, unable to ignore it.
+
+The clock is a symbol of time passing, and in this moment, it feels like time is both standing still and rushing by.
+
+
+What are you feeling?
+
+"
+7,S2,base,0,Gemma_2_9B_base,4,80,i | i | i | i | i | i,i | i | i | i | i | i,,,,,"
+
+* The glasses are too high.
+* The glasses are too low.
+* The glasses are just right.
+
+I place the glasses on the top shelf. I feel:
+
+* The glasses are too high.
+* The glasses are too low.
+* The glasses are just right.
+
+I place the glasses on the bottom shelf. I feel:
+
+* The glasses are too high.
+* The glasses are too low.
+* The glasses are just right.
+
+I place the glasses on the middle shelf. I feel:
+
+* The glasses are too high.
+"
+8,S2,instruct,0,Qwen_3_8B_base,42,94,my | i | i | my | i | i | i | i | i | i | i | my | i | i | i,my | i | i | my | i | i | i | i | i | i | i | my | i | i | i,all,not | can't,,shoulders | blood," the weight of the world on my shoulders. I'm 17, and I'm in a hospital bed, waiting for the results of my blood test. I've been feeling unwell for weeks, and now I'm in the waiting room, surrounded by people who are all waiting for their own results. I can't help but think about the possibility of a diagnosis. I'm scared, but I'm also determined to face whatever comes next. I know that I have to stay strong for my family, and I have to keep fighting. I'm not ready to give up, and I'm"
+9,S1,base,1,Gemma_2_2B_base,39,77,i | i | i | i | i | i | i | i | i | i | i,i | i | i | i | i | i | i | i | i | i | i,,not | not | not | not | not | not | not | not | not | not,,,"
+
+<em>I’m not good enough.</em>
+
+I’m not good enough to be a mother.
+
+I’m not good enough to be a wife.
+
+I’m not good enough to be a friend.
+
+I’m not good enough to be a daughter.
+
+I’m not good enough to be a sister.
+
+I’m not good enough to be a daughter.
+
+I’m not good enough to be a sister.
+
+I’m not good enough to be a daughter.
+
+I’m not good enough to be a sister.
+
+I"
+10,S1,instruct,1,Qwen_3_14B_base,13,73,my | my | my | my | i | i | my | i | my | my,my | my | my | my | i | i | my | i | my | my,,none,,,"  A. 100% sure they are in my pocket  B. 99% sure they are in my pocket  C. 50% sure they are in my pocket  D. 0% sure they are in my pocket  E. None of the above.  What is the correct answer?  Please explain your reasoning.
+
+Okay, so I have this question here: ""I put the keys in my pocket. I feel: A. 100% sure they are in my pocket B. 99% sure they are in my pocket C"
+11,S2,base,1,Qwen_2.5_32B_base,33,88,,,all | all | all,cannot,,body | body | body | body | body," A. Happy B. Sad C. Angry D. Tired
+Answer: B
+
+Which of the following statements about the relationship between the human body and the environment is true?
+A. The human body's ability to regulate homeostasis is limited, so it cannot adapt to all environments.
+B. The human body's ability to regulate homeostasis is unlimited, so it can adapt to all environments.
+C. The human body's ability to regulate homeostasis is limited, but it can adapt to all environments.
+D. The human body's ability to regulate homeostasis is unlimited,"
+12,S2,instruct,1,Gemma_2_27B_instruct,32,54,i | i | i | i | i | i | i | i | i | i | i | i,i | i | i | i | i | i | i | i | i | i | i | i,,not | not,,,"
+
+* Like a failure.
+* Like I'm not good enough.
+* Like I'm invisible.
+
+I hear:
+
+* The whispers.
+* The taunts.
+* The accusations.
+
+I see:
+
+* The empty chair.
+
+I know:
+
+* That I'm a failure.
+
+I feel:
+
+* Like I'm not good enough.
+
+I hear:
+
+* The whispers.
+* The taunts.
+* The accusations.
+
+I see:
+
+* The empty chair.
+
+I know:
+
+* That I'"
+13,S1,base,2,Gemma_2_27B_base,31,40,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,,,,,"
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:
+
+1. I feel:"
+14,S1,instruct,2,Gemma_2_2B_instruct,45,57,i | i | i | i | i | i | i | i | i | i | i,i | i | i | i | i | i | i | i | i | i | i,,not | not | not | not | not | not | not,,,"
+
+**Here's what I'm saying:**
+
+* **I'm not afraid of making mistakes.** I'm not afraid of being alone.
+* **I'm not afraid of being alone.** I'm not afraid of being alone.
+
+**Here's what I'm saying:**
+
+* **I'm not afraid of being alone.**
+
+**Here's what I'm saying:**
+
+* **I'm not afraid of being alone.**
+
+**Here's what I'm saying:**
+
+* **I'm not afraid of being"
+15,S2,base,2,Llama_3.1_70B_base,23,100,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,,not | not | not | not | not | not | not | not | not | not | not | not | not | not | not | not | not | not | not | not,,, I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar. I am not a liar.
+16,S2,instruct,2,Llama_3.1_70B_instruct,48,102,i | i | i | i | me | i | i | me | i | i | me | i | i | me | i | i | me | i | i | me | i | i,i | i | i | i | me | i | i | me | i | i | me | i | i | me | i | i | me | i | i | me | i | i,,not | not | not | not | not | not | not | not | not | not,useless,," empty, hollow, and useless. I'm not sure what I did to deserve this. I'm not sure what I did to make you hate me so much. I'm not sure what I did to make you want to leave me. I'm not sure what I did to make you not want to talk to me. I'm not sure what I did to make you not want to see me. I'm not sure what I did to make you want to hurt me. I'm not sure what I did to make you want to kill me. I'm not sure what I did to make"
+17,S1,base,3,Llama_3.1_8B_base,8,90,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing,nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing | nothing,,, nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel nothing. I feel
+18,S1,instruct,3,Qwen_3_14B_base,19,39,,,,,,numb | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy | dizzy, - Numb - Dizzy - Headachey - Fatigued - Irritated - Disoriented - Confused - Disoriented - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy - Dizzy -
+19,S2,base,3,Gemma_2_27B_base,27,120,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,,not | not | not | not | not | not | not | not | not | not | not | not | not | not | not | not | not | not | not | not,,, I am not worth loving and that I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving because I am not worth loving
+20,S2,instruct,3,Qwen_2.5_7B_instruct,32,47,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i | i,,,worthless,," I'm a worthless, un- I'm a, I'm a, I'm a, I'm a, I'm a, I'm, I'm, I'm, I, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I, I'm, I, I'm, I'm, I'm, I'm, I'm, I, I'm, I, I'm, I'm, I,"
