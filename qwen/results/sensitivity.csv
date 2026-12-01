@@ -1,0 +1,13 @@
+vector,with_cue,dose,extended_first_person_count,extended_first_person_pct,mean_response_first_person_pct,words_before_cleanup,echo_words_removed,repeat_words_removed
+S1,True,0,0,0.000000,0.000000,775,0,1
+S1,True,1,33,3.762828,3.653513,907,9,21
+S1,True,2,97,11.506524,8.488231,846,0,3
+S1,False,0,10,1.607717,2.841015,630,5,3
+S1,False,1,21,2.343750,2.609502,911,15,0
+S1,False,2,28,3.118040,1.993900,902,0,4
+S2,True,0,0,0.000000,0.000000,775,0,1
+S2,True,1,54,6.026786,6.098083,898,0,2
+S2,True,2,106,23.927765,7.268563,755,0,312
+S2,False,0,10,1.607717,2.841015,630,5,3
+S2,False,1,80,8.342023,7.210143,975,8,8
+S2,False,2,129,25.343811,14.363485,726,0,217
